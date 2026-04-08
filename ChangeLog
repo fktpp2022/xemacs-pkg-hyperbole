@@ -1,0 +1,63 @@
+2023-03-21  Aidan Kehoe  <kehoea@parhasard.net>
+
+	* Makefile (VERSION): XEmacs package 1.23 released.
+
+2023-03-21  Aidan Kehoe  <kehoea@parhasard.net>
+
+	* Makefile (EXTRA_SOURCES): 
+	Remove hsite.el from this given that it is already in
+	EARLY_GENERATED_LISP, avoid duplicate file in the tar file. Thank
+	you for the investigation Mats Lidell.
+
+2021-10-02  Aidan Kehoe  <kehoea@parhasard.net>
+
+	* man/hyperbole.texi:
+	Remove the obsolescent @refill command from this file.
+
+2014-05-15  Norbert Koch  <viteno@xemacs.org>
+
+	* Makefile (VERSION): XEmacs package 1.22 released.
+
+2014-05-15  Norbert Koch  <viteno@xemacs.org>
+
+	* Makefile (VERSION): XEmacs package 1.21 released.
+
+2014-05-13  Jerry James  <james@xemacs.org>
+
+	* .cvsignore: Remove.
+	* .hgignore: New file.
+	* man/hyperbole.texi: Update for texinfo 5.x.
+
+2013-11-12  Norbert Koch  <viteno@xemacs.org>
+
+	* Makefile (VERSION): XEmacs package 1.20 released.
+
+2013-11-12  Mats Lidell  <matsl@xemacs.org>
+
+	* Synced with FSF version 5.0.5
+
+2013-04-17  Norbert Koch  <viteno@xemacs.org>
+
+	* Makefile (VERSION): XEmacs package 1.19 released.
+
+2013-04-14  Mats Lidell  <matsl@xemacs.org>
+
+	* Synced with FSF version 5.0.4
+
+2012-01-13  Norbert Koch  <viteno@xemacs.org>
+
+	* Makefile (VERSION): XEmacs package 1.18 released.
+
+2012-01-12  Mats Lidell  <matsl@xemacs.org>
+
+	* Synced with FSF version 5.0.3
+
+2007-06-27  Norbert Koch  <viteno@xemacs.org>
+
+	* Makefile (VERSION): XEmacs package 1.17 released.
+
+2007-06-26  Mats Lidell  <matsl@contactor.se>
+
+	* Synced with FSF version 5.0.1.
+
+

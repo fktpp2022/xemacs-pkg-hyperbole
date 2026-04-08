@@ -1,0 +1,89 @@
+			     What is new!?
+
+	 See "ChangeLog" for a detailed view of the changes.
+
+===========================================================================
+*				V5.0.5
+===========================================================================
+
+  GENERAL
+
+      Fixes a problem in hyperbole.texi so it is compatible with
+      makeinfo 5.x
+
+===========================================================================
+*				V5.0.4
+===========================================================================
+
+  GENERAL
+
+      This relase fixes a security problem in Automake-generated
+      Makefiles.
+
+===========================================================================
+*				V5.0.3
+===========================================================================
+
+  GENERAL
+
+      ibuffer is now supported as an alternative to buffer-menu for
+      middle modeline click. This is customizable.
+
+      Help function for explicit buttons does now give some output.
+
+  EMACS VERSIONS
+
+      Building with Emacs-22 does now work.
+
+      Some warnings when compiling with Emacs-22 has been removed.
+
+===========================================================================
+*				V5.0.2
+===========================================================================
+
+  GENERAL
+
+      Migrated the license to GPLv3.
+
+===========================================================================
+*				V5.0.1
+===========================================================================
+
+  GENERAL
+
+      Version 5.0.1 is a bug fix release fixing some compatibility
+      issues with the OO-Browser.
+
+===========================================================================
+*				V5.0
+===========================================================================
+
+  GENERAL
+
+      This is based on version 4.01 release in 1996. It contains
+      basically the same functionality as 4.01 possibly modified in
+      some areas due to new functionality available in modern versions
+      of Emacs.
+
+      The latest version released by the author Bob Weiner was
+      4.18. New functions and bugs fixed in 4.18 has not been synced
+      into this version. Please use the maillist, bug-hyperbole, to
+      report these types of problems and any other bug or suggestion.
+
+  DOCUMENTATION
+
+    - Documentation is not fully up to date and some reminiscences of
+      version 4.* can still be there.
+
+  EMACS VERSIONS
+
+    - Emacs-21 is supported.
+
+    - The support of the variety of Emacs versions available at 1996
+      and earlier, has been dropped. Some support is still there in
+      the source but will gradually be removed.
+
+  WINDOW CONFIGURATIONS
+
+    - Unnamed configurations are now local to the frame where they
+      were created.
